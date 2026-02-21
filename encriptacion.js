@@ -72,25 +72,8 @@ function procesar(modo) {
 
     document.getElementById("resultado").innerText = resultado;
 }
+
 //PARTE 5
-function contienePalabras(texto) {
-    let textoMinuscula = texto.toLowerCase();
-
-    for (let palabra of DICCIONARIO) {
-
-        // Buscamos palabra completa
-        if (textoMinuscula.includes(" " + palabra + " ") ||
-            textoMinuscula.startsWith(palabra + " ") ||
-            textoMinuscula.endsWith(" " + palabra) ||
-            textoMinuscula === palabra) {
-
-            return true;
-        }
-    }
-
-    return false;
-}
-//PARTE 6
 document.getElementById("metodo").addEventListener("change", function () {
     let metodo = this.value;
     let grupo = document.getElementById("grupoDesplazamiento");

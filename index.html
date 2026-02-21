@@ -1,165 +1,66 @@
 <!DOCTYPE html>
-<!-- Declaramos que el documento es HTML5 -->
-
 <html lang="es">
-<!-- Indicamos que el idioma principal es español -->
-
+<!--PARTE 1-->
 <head>
-    <!-- Configuración interna del documento -->
-
     <meta charset="UTF-8">
-    <!-- Permite usar caracteres especiales como ñ, tildes, etc -->
-
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- Hace que la página sea responsive (adaptable a celular) -->
-
-    <title>Cipher Pro | Cifrado César y Atbash</title>
-    <!-- Título que aparece en la pestaña del navegador -->
-
+    <title>Cifrado César y Atbash</title>
     <link rel="stylesheet" href="styles.css">
-    <!-- Conectamos nuestro archivo CSS para el diseño -->
-
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
-    <!-- Importamos una fuente moderna desde Google Fonts -->
 </head>
 
+<!--PARTE 2-->
 <body>
-    <!-- Todo lo visible para el usuario va dentro del body -->
     
     <div class="container">
-        <!-- Contenedor principal que actúa como tarjeta central -->
-
+        <!--2.1-->
         <h2>Sistema de Cifrado</h2>
-        <!-- Título principal visible -->
-
         <p class="subtitle">César & Atbash Online</p>
-        <!-- Subtítulo decorativo -->
-
-        <!-- ============================= -->
-        <!-- ÁREA DONDE EL USUARIO ESCRIBE -->
-        <!-- ============================= -->
-
+         <!--2.2-->
         <div class="input-group">
             <label>Texto:</label>
-            <!-- Etiqueta descriptiva -->
-
             <textarea id="texto" placeholder="Escribe tu mensaje aquí..." rows="4"></textarea>
-            <!-- 
-                Área de texto donde el usuario escribe el mensaje.
-                El id="texto" permite acceder a este elemento desde JavaScript.
-            -->
         </div>
-
-        <!-- ============================= -->
-        <!-- INPUTS EN FORMATO GRID -->
-        <!-- ============================= -->
-
+         <!--2.3-->
         <div class="grid-inputs">
-            <!-- Contenedor que organiza inputs en columnas -->
-
             <div class="input-group">
                 <label>Conjunto de caracteres:</label>
-
                 <input type="text" id="conjunto" value="ABCDEFGHIJKLMNOPQRSTUVWXYZ">
-                <!-- 
-                    Aquí el usuario define el conjunto de caracteres.
-                    Ejemplo:
-                    ABCDEFGHIJKLMNOPQRSTUVWXYZ
-                    Esto permite personalizar el cifrado.
-                -->
             </div>
-
             <div class="input-group" id="grupoDesplazamiento">
                 <label>Desplazamiento:</label>
-
                 <input type="number" id="desplazamiento" value="3">
-                <!-- 
-                    Número usado para el cifrado César.
-                    Ejemplo: 3 significa mover 3 posiciones.
-                -->
             </div>
         </div>
-
-        <!-- ============================= -->
-        <!-- SELECTOR DE MÉTODO -->
-        <!-- ============================= -->
-
+      <!--2.4-->
         <div class="input-group">
             <label>Método de cifrado:</label>
-
             <select id="metodo">
-                <!-- 
-                    Permite elegir qué módulo usar.
-                    JavaScript leerá este valor.
-                -->
-
                 <option value="cesar">Cifrado César</option>
                 <option value="atbash">Cifrado Atbash</option>
             </select>
         </div>
-
-        <!-- ============================= -->
-        <!-- BOTONES DE ACCIÓN -->
-        <!-- ============================= -->
-
+        <!--2.5-->
         <div class="buttons">
-
             <div class="main-btns">
-                <!-- Botones principales -->
-
                 <button onclick="cifrar()" class="btn-primary">
                     Cifrar
                 </button>
-                <!-- 
-                    Al hacer clic ejecuta la función cifrar()
-                    definida en encriptacion.js
-                -->
-
                 <button onclick="descifrar()" class="btn-secondary">
                     Descifrar
                 </button>
-                <!-- Ejecuta la función descifrar() -->
             </div>
-              
         </div>
-
-        <!-- ============================= -->
-        <!-- CAJA DE RESULTADO -->
-        <!-- ============================= -->
-
+       <!--2.6-->
         <div class="resultado-box">
-
             <h3>Resultado:</h3>
-
             <p id="mensajeSistema"></p>
-            <!-- 
-                Aquí se muestra el mensaje del sistema.
-                Ejemplo:
-                "SISTEMA: Módulo César detectado"
-            -->
-
             <p id="resultado">Esperando mensaje...</p>
-            <!-- 
-                Aquí se muestra el texto cifrado o descifrado.
-                JavaScript modifica este contenido dinámicamente.
-            -->
-
         </div>
 
     </div>
-
-    <!-- ============================= -->
-    <!-- CONEXIÓN CON JAVASCRIPT -->
-    <!-- ============================= -->
-
+    <!--PARTE 3-->
     <script src="encriptacion.js"></script>
-    <!-- 
-        Este archivo contiene:
-        - Función cifradoCesar()
-        - Función cifradoAtbash()
-        - Función detectar()
-        - Lógica matemática del sistema
-    -->
 
 </body>
 </html>
